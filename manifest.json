@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "TabTriage",
+  "version": "1.1",
+  "description": "Stay focused by controlling tab overload.",
+  "permissions": ["tabs", "storage", "notifications"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+    
+  }
+}
